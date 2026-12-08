@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { Download, CheckCircle2 } from 'lucide-react'
+import { CheckCircle2 } from 'lucide-react'
 import { profile, heroStack } from '@/data/profile'
 import { AccentHeading } from '@/components/kit/SectionHeading'
 import Button from '@/components/kit/Button'
@@ -33,15 +33,9 @@ export default function Hero() {
             <Button href="#experience" variant="white" icon="right">
               See my experience
             </Button>
-            {profile.cvUrl ? (
-              <a href={profile.cvUrl} download className="btn btn-outline">
-                <Download size={16} /> Download CV
-              </a>
-            ) : (
-              <Button href="#contact" variant="outline" bubble={false}>
-                Get in touch
-              </Button>
-            )}
+            <Button href="#contact" variant="outline" bubble={false}>
+              Get in touch
+            </Button>
           </div>
 
           <ul className="mt-11 flex flex-wrap gap-2 font-mono text-[12.5px] text-[#c9cfdc]">

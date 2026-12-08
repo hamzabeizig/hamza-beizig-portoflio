@@ -20,8 +20,6 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/hamza-beizig-software-engineer/',
     avatar: '/hamza-cv.jpg',
     available: true,
-    // Path of the downloadable CV in /public. Leave empty to hide the "Download CV" buttons.
-    cvUrl: '',
 } as const
 
 export const navLinks = [
