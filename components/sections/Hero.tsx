@@ -68,7 +68,7 @@ export default function Hero() {
             </p>
           </div>
 
-          <div className="absolute -right-3 top-8 hidden rounded-2xl border border-white/12 bg-[#141a29] px-4 py-3 shadow-[0_20px_50px_rgba(0,0,0,0.35)] min-[480px]:block sm:-right-6">
+          <div className="absolute -right-3 top-[50%] hidden rounded-2xl border border-white/12 bg-[#141a29] px-4 py-3 shadow-[0_20px_50px_rgba(0,0,0,0.35)] min-[480px]:block sm:-right-6">
             <p className="flex items-center gap-1.5 font-mono text-[12px] text-[var(--mint)]">
               <CheckCircle2 size={13} /> migrated to
             </p>
