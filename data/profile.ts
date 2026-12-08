@@ -83,6 +83,8 @@ export type Experience = {
     client: string
     clientCountries: CountryCode[]
     bullets: string[]
+    /** Short, card-sized version of the bullets */
+    highlights: string[]
     env: string[]
 }
 
@@ -110,6 +112,7 @@ export const experience: Experience[] = [
             'Refinement workshops with the PO and the designer, and task estimation in Sprint Planning.',
             'Daily use of Claude Code for code analysis, unit tests, refactoring and documentation — with systematic review and no client data shared.',
         ],
+        highlights: ['Financial & tax simulation engines with BigDecimal precision', 'Secure REST APIs (JWT, Swagger), Liquibase migrations, Apache POI reports', 'Migration to Java 21 · Spring Boot 4.1 · Angular 21'],
         env: ['Java 17/21', 'Spring Boot 3.x/4.1', 'Angular 14 → 21', 'TypeScript', 'RxJS', 'MySQL', 'Liquibase', 'Apache POI', 'Docker', 'GitLab CI/CD', 'Claude Code'],
     },
     {
@@ -131,6 +134,7 @@ export const experience: Experience[] = [
             'Angular management screens from Figma mock-ups: lists with search and pagination, forms and detail pages.',
             'JUnit 5 / Mockito tests of the stock rules, and technical guides to ease developer onboarding.',
         ],
+        highlights: ['Catalogue, stock, orders & invoicing modules', 'Transactional stock rules and product variants', 'Liquibase changeSets, JUnit 5 / Mockito tests'],
         env: ['Java 17', 'Spring Boot 3.0', 'Spring Data JPA', 'Angular 14', 'MySQL', 'Liquibase', 'JUnit 5', 'Mockito', 'Figma'],
     },
     {
@@ -150,6 +154,7 @@ export const experience: Experience[] = [
             'Modelled NFT ownership and transfers with Neo4j; interaction with Ethereum smart contracts through Web3j.',
             'Feature delivery in an international Scrum team, on site in Luxembourg.',
         ],
+        highlights: ['Spring Boot APIs to manage and trade digital assets', 'NFT ownership in Neo4j, Ethereum smart contracts via Web3j', 'On site in an international Scrum team'],
         env: ['Java 17', 'Spring Boot 2.7', 'Angular 14', 'TypeScript', 'Neo4j', 'Web3j', 'Solidity'],
     },
     {
@@ -168,6 +173,7 @@ export const experience: Experience[] = [
             'Built custom websites for four clients from Figma mock-ups.',
             'SEO, performance and user-experience optimisation; technical audits, deployment and hosting on OVHcloud.',
         ],
+        highlights: ['Custom websites for four clients from Figma mock-ups', 'SEO, performance & UX, technical audits, OVHcloud hosting'],
         env: ['PHP', 'WordPress', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Figma', 'OVHcloud'],
     },
     {
@@ -186,6 +192,7 @@ export const experience: Experience[] = [
             'Designed a web and mobile application with React and React Native.',
             'Built the scheduling, profiles and notifications modules and the Node.js / Express APIs.',
         ],
+        highlights: ['Web & mobile app with React and React Native', 'Scheduling, profiles & notifications, Node.js / Express APIs'],
         env: ['JavaScript', 'Node.js', 'Express', 'React', 'React Native', 'MongoDB', 'Adobe XD'],
     },
 ]
