@@ -6,7 +6,7 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import ReCAPTCHA from 'react-google-recaptcha'
 import { Mail, Phone, MapPin, Linkedin, ArrowUpRight, Loader2, Check } from 'lucide-react'
-import { profile, contactTopics, mapEmbedUrl, navLinks } from '@/data/profile'
+import { profile, contactTopics, navLinks } from '@/data/profile'
 import { AccentHeading } from '@/components/kit/SectionHeading'
 import SpectrumLine from '@/components/kit/SpectrumLine'
 import { cn } from '@/lib/utils'
@@ -25,8 +25,6 @@ const info = [
   { icon: Linkedin, label: 'LinkedIn', value: 'hamza-beizig', href: profile.linkedin },
 ]
 
-// A dark Google Maps styling passed to the embed via the legacy iframe is not
-// configurable; we keep the existing embed and wrap it in a dark, rounded frame.
 
 export default function Contact() {
   const [topic, setTopic] = useState(contactTopics[0])
@@ -98,9 +96,9 @@ export default function Contact() {
           {/* Left */}
           <div className="min-w-0">
             <p className="eyebrow mb-3 text-[var(--on-ink-dim)]">Contact</p>
-            <AccentHeading text="Let's build something *smart.*" className="h2 text-white" />
+            <AccentHeading text="Let's build your *next feature.*" className="h2 text-white" />
             <p className="mt-5 max-w-[460px] text-[16px] leading-relaxed text-[var(--on-ink-muted)]">
-              Have a role, a product idea, or an AI integration in mind? I&apos;m always happy to talk.
+              A full-time role or a freelance mission on a Java / Angular stack? Tell me about your team and timeline.
             </p>
 
             <div className="mt-8 grid grid-cols-1 gap-3 min-[440px]:grid-cols-2">
@@ -129,18 +127,6 @@ export default function Contact() {
               })}
             </div>
 
-            {/* Map */}
-            <div className="mt-6 overflow-hidden rounded-[20px] border border-white/10">
-              <iframe
-                src={mapEmbedUrl}
-                width="100%"
-                height="240"
-                style={{ border: 0, filter: 'grayscale(0.4) invert(0.9) hue-rotate(180deg)' }}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Monastir, Tunisia"
-              />
-            </div>
           </div>
 
           {/* Right — form */}
@@ -186,7 +172,7 @@ export default function Contact() {
               <Field label="Email" error={errors.email?.message}>
                 <input
                   {...register('email')}
-                  placeholder="you@email.com"
+                  placeholder="you@company.com"
                   className="input-field"
                   autoComplete="email"
                 />
@@ -195,7 +181,7 @@ export default function Contact() {
                 <textarea
                   {...register('message')}
                   rows={4}
-                  placeholder="A few words about what you need…"
+                  placeholder="Stack, team, timeline…"
                   className="input-field resize-none"
                 />
               </Field>
@@ -211,7 +197,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={status === 'loading' || !token}
-                className="btn btn-ink w-full justify-center disabled:opacity-60"
+                className="btn btn-blue w-full justify-center disabled:cursor-not-allowed disabled:opacity-70"
               >
                 {status === 'loading' ? (
                   <>
@@ -249,8 +235,7 @@ export default function Contact() {
         <footer className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <div className="flex items-center gap-2.5">
             <span
-              className="grid h-7 w-7 place-items-center rounded-full text-[11px] font-semibold text-white"
-              style={{ background: 'var(--grad)' }}
+              className="grid h-7 w-7 place-items-center rounded-[9px] bg-[var(--blue)] text-[11px] font-semibold text-white"
             >
               HB
             </span>
@@ -264,7 +249,7 @@ export default function Contact() {
             ))}
           </div>
           <p className="text-[12.5px] text-[var(--on-ink-dim)]">
-            {new Date().getFullYear()}
+            © {new Date().getFullYear()} Hamza Beizig
           </p>
         </footer>
       </div>

@@ -156,7 +156,7 @@
 }
 
 .h1 {
-  font-size: 88px;
+  font-size: 76px;
   line-height: 0.98;
   letter-spacing: -0.055em;
   font-weight: 600;
@@ -269,6 +269,14 @@
   background: var(--ink);
   color: var(--on-ink);
 }
+.btn-blue {
+  background: #2459e0;
+  color: #fff;
+}
+.btn-blue .bubble {
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+}
 .btn-outline {
   background: transparent;
   border: 1px solid var(--ink-line);
@@ -348,15 +356,15 @@
 /* ---------- Responsive typography (mirrors mockup container queries) ---------- */
 @media (min-width: 1700px) {
   .h1 {
-    font-size: 96px;
+    font-size: 84px;
   }
   .h2 {
-    font-size: 66px;
+    font-size: 62px;
   }
 }
 @media (max-width: 1240px) {
   .h1 {
-    font-size: 70px;
+    font-size: 64px;
   }
   .h2 {
     font-size: 48px;
@@ -367,10 +375,10 @@
 }
 @media (max-width: 960px) {
   .h1 {
-    font-size: 56px;
+    font-size: 54px;
   }
   .h2 {
-    font-size: 44px;
+    font-size: 42px;
   }
 }
 @media (max-width: 620px) {
@@ -379,10 +387,10 @@
     border-radius: 26px;
   }
   .h1 {
-    font-size: 50px;
+    font-size: 42px;
   }
   .h2 {
-    font-size: 40px;
+    font-size: 34px;
   }
   .h3 {
     font-size: 24px;

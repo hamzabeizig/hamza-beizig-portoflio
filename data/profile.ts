@@ -1,364 +1,8 @@
 // =============================================================================
-// Single source of truth for the portfolio content.
-// Real data first; any authored copy is marked with a NOTE comment below.
+// Single source of truth for the portfolio content — aligned with the CV.
 // =============================================================================
 
-export const profile = {
-    name: 'Hamza Beizig',
-    role: 'Software Engineer · Full-Stack Developer',
-    location: 'Monastir, Tunisia',
-    timezone: 'UTC+1',
-    email: 'beizig.hamza@gmail.com',
-    phone: '+216 54 023 799',
-    linkedin: 'https://www.linkedin.com/in/hamza-beizig-software-engineer/',
-    avatar: '/hamza-profile.png',
-    available: true,
-    stats: {years: '3+', countries: ['TN', 'FR', 'LU', 'CH'] as const, companies: 7},
-    ai: ['OpenAI', 'Claude', 'DeepSeek'] as const,
-} as const
-
-export const heroChat = {
-    question: 'Does Hamza work with AI?',
-    answer: 'Yes — he integrates LLMs and AI agents into web apps.',
-}
-
-export const companies = [
-    'DIGCODER',
-    'ALLIANCE',
-    'NEOFACTO',
-    'IMMO360',
-    'MOODLAB',
-    'CARHABTEK',
-    'COSOFTIT',
-] as const
-
-// Optional grayscale logos when present in /public
-export const companyLogos: Record<string, string> = {
-    DIGCODER: '/logo-digcoder.png',
-    ALLIANCE: '/logo-alliance.png',
-    NEOFACTO: '/logo-neofacto.png',
-    IMMO360: '/logo-immo360.png',
-    CARHABTEK: '/logo-carhabtek.png',
-}
-
-export const stats = [
-    {value: '3+', label: 'Years of experience'},
-    {value: '4', label: 'Countries', countries: ['TN', 'FR', 'LU', 'CH']},
-    {value: '7', label: 'Companies worked with'},
-]
-
-export const services = [
-    {
-        title: 'Full-Stack Development',
-        text: 'Intuitive UIs and optimized back-end systems for a smooth user experience.',
-    },
-    {
-        title: 'AI & Agents Integration',
-        text: 'LLMs, prompt engineering and AI agents (OpenAI, Claude, DeepSeek) to build intelligent, automated solutions.',
-        featured: true,
-        chips: ['OpenAI API', 'Claude API', 'DeepSeek', 'Prompt Engineering'],
-    },
-    {
-        title: 'Performance & UX',
-        text: 'Optimizing apps and leveraging data to enhance web performance and UX.',
-    },
-    {
-        title: 'Testing & Quality',
-        text: 'Automated tests and code reviews to ensure quality, reliability and performance.',
-    },
-]
-
 export type CountryCode = 'TN' | 'FR' | 'LU' | 'CH'
-
-export const education = [
-    {
-        id: 'esprit',
-        kind: 'education' as const,
-        school: 'Esprit School of Engineering',
-        degree: 'Engineering Degree in Software Development',
-        start: '2020-09',
-        end: '2023-06',
-        country: 'TN' as CountryCode,
-        summary:
-            'Specialized in full-stack development, software architecture, and modern development practices.',
-    },
-    {
-        id: 'isimm',
-        kind: 'education' as const,
-        school: 'ISIMM — Higher Institute of Computer Science and Mathematics of Monastir',
-        degree: "Bachelor's Degree in Computer Sciences",
-        start: '2017-09',
-        end: '2020-06',
-        country: 'TN' as CountryCode,
-        summary: 'Foundation in computer science principles and programming fundamentals.',
-    },
-]
-
-export const experience = [
-    {
-        id: 'digcoder',
-        kind: 'experience' as const,
-        current: true,
-        title: 'Fullstack Developer',
-        company: 'DIGCODER',
-        location: 'Monastir, Tunisia',
-        start: '2024-01',
-        end: null,
-        countries: ['TN', 'FR'] as CountryCode[],
-        project: 'Easy By Exceliances (France)',
-        bullets: [
-            'Built REST APIs with Spring Boot, integrating business processing pipelines with low-latency data exchange',
-            'Created reusable Angular components and AI-driven interfaces to accelerate frontend development cycles',
-            'Conducted code reviews and resolved critical anomalies, ensuring production stability',
-            'Collaborated with Product Owner and Designer to align functional, UX and delivery goals',
-        ],
-        labels: ['APIs', 'Front-end', 'Quality', 'Collaboration'],
-        tags: ['Spring Boot', 'Angular', 'AI', 'Agile'],
-    },
-    {
-        id: 'alliance-fs',
-        kind: 'experience' as const,
-        title: 'Fullstack Developer',
-        company: 'ALLIANCE',
-        location: 'Sousse, Tunisia',
-        start: '2023-05',
-        end: '2023-12',
-        countries: ['TN'] as CountryCode[],
-        project: 'EasyScope (Tunisia)',
-        bullets: [
-            'Designed backend architectures with Spring Boot, optimizing stability and performance of business services',
-            'Built reactive and intuitive Angular interfaces with AI tools integration to enhance user experience',
-            'Proactive diagnostics and targeted fixes ensuring continuity and reliability in production',
-            'Wrote detailed technical guides to accelerate team onboarding',
-        ],
-        labels: ['Architecture', 'Front-end', 'Reliability', 'Docs'],
-        tags: ['Spring Boot', 'Angular', 'AI'],
-    },
-    {
-        id: 'neofacto',
-        kind: 'experience' as const,
-        title: 'Fullstack Developer (Intern)',
-        company: 'NEOFACTO',
-        location: 'Esch-sur-Alzette, Luxembourg',
-        start: '2022-10',
-        end: '2023-04',
-        countries: ['LU'] as CountryCode[],
-        project: 'Perikles (Luxembourg)',
-        bullets: [
-            'Developed smart contracts and secure backend services in a blockchain environment',
-            'Optimized Web3 platform performance, reducing observed latencies',
-            'Collaborated in an international Agile team to deliver critical features on time',
-        ],
-        labels: ['Blockchain', 'Performance', 'Teamwork'],
-        tags: ['Solidity', 'Web3', 'Agile'],
-    },
-    {
-        id: 'alliance-web',
-        kind: 'experience' as const,
-        title: 'Web Developer',
-        company: 'ALLIANCE',
-        location: 'Sousse, Tunisia',
-        start: '2021-08',
-        end: '2022-09',
-        countries: ['TN', 'CH'] as CountryCode[],
-        project: 'Carhabtek & Ayo Prestige Tour (Tunisia) — BeautifyMe & Immo360 (Switzerland)',
-        bullets: [
-            'Developed custom websites for multiple clients ensuring performance and stability',
-            'SEO optimization increasing visibility and organic traffic',
-            'Conducted technical audits improving UX and overall quality',
-        ],
-        labels: ['Websites', 'SEO', 'Audits'],
-        tags: ['WordPress', 'SEO', 'PHP'],
-    },
-    {
-        id: 'cosoft',
-        kind: 'experience' as const,
-        title: 'Web & Mobile Developer (Intern)',
-        company: 'COSOFT-IT',
-        location: 'Monastir, Tunisia',
-        start: '2020-03',
-        end: '2020-06',
-        countries: ['TN'] as CountryCode[],
-        project: 'AlloDoctor (Tunisia)',
-        bullets: [
-            'Designed and developed a web and mobile app to simplify appointment booking',
-            'Implemented key modules (scheduling, profiles, notifications) improving user experience',
-            'Continuous performance and stability improvements',
-        ],
-        labels: ['Product', 'Features', 'Performance'],
-        tags: ['Web', 'Mobile'],
-    },
-]
-
-// Journey KPIs
-export const journeyKpis = [
-    {value: '2017', label: 'Started in CS'},
-    {value: '2', label: 'Degrees'},
-    {value: '5', label: 'Roles'},
-    {value: 'TN · FR · LU · CH', label: 'Countries'},
-]
-
-// Periodic table of the stack
-export type Family = 'ai' | 'lang' | 'front' | 'back' | 'data' | 'tools' | 'design'
-
-export const familyMeta: Record<Family, { label: string; color: string }> = {
-    ai: {label: 'AI & LLMs', color: 'var(--fam-ai)'},
-    lang: {label: 'Languages', color: 'var(--fam-lang)'},
-    front: {label: 'Front-end', color: 'var(--fam-front)'},
-    back: {label: 'Back-end', color: 'var(--fam-back)'},
-    data: {label: 'Databases', color: 'var(--fam-data)'},
-    tools: {label: 'Workflow', color: 'var(--fam-tools)'},
-    design: {label: 'Design & CMS', color: 'var(--fam-design)'},
-}
-
-export const stack: [string, string, Family][] = [
-    ['Oa', 'OpenAI API', 'ai'],
-    ['Cl', 'Claude API', 'ai'],
-    ['Ds', 'DeepSeek', 'ai'],
-    ['Pe', 'Prompt Engineering', 'ai'],
-    ['Ag', 'AI Agents', 'ai'],
-    ['Jv', 'Java', 'lang'],
-    ['Ts', 'TypeScript', 'lang'],
-    ['Js', 'JavaScript', 'lang'],
-    ['Ph', 'PHP', 'lang'],
-    ['So', 'Solidity', 'lang'],
-    ['Nx', 'Next.js', 'front'],
-    ['Re', 'React', 'front'],
-    ['Ng', 'Angular', 'front'],
-    ['Ht', 'HTML', 'front'],
-    ['Cs', 'CSS', 'front'],
-    ['Bs', 'Bootstrap', 'front'],
-    ['Sb', 'Spring Boot', 'back'],
-    ['Hb', 'Hibernate', 'back'],
-    ['Nd', 'Node.js', 'back'],
-    ['Ra', 'REST APIs', 'back'],
-    ['W3', 'Web3', 'back'],
-    ['Ju', 'JUnit', 'back'],
-    ['Mo', 'Mocha.js', 'back'],
-    ['Pg', 'PostgreSQL', 'data'],
-    ['My', 'MySQL', 'data'],
-    ['Mg', 'MongoDB', 'data'],
-    ['N4', 'Neo4j', 'data'],
-    ['Gh', 'GitHub', 'tools'],
-    ['Gl', 'GitLab', 'tools'],
-    ['Ji', 'Jira', 'tools'],
-    ['Cf', 'Confluence', 'tools'],
-    ['Tr', 'Trello', 'tools'],
-    ['Sc', 'Scrum', 'tools'],
-    ['Fg', 'Figma', 'design'],
-    ['Xd', 'Adobe XD', 'design'],
-    ['Um', 'UML', 'design'],
-    ['Dp', 'Design Patterns', 'design'],
-    ['Wp', 'WordPress', 'design'],
-]
-
-export const softSkills = ['Collaboration', 'Problem-solving', 'Adaptability', 'Communication']
-
-// Selected work — real projects from the previous portfolio.
-// NOTE: `description` lines are authored (sober, domain-accurate) — not sourced.
-export const projects = [
-    {
-        title: 'Easy By Exceliances',
-        type: 'Web App',
-        image: '/project-easy.png',
-        tech: ['Java', 'Angular', 'Spring Boot', 'REST API', 'MySQL'],
-        url: 'https://easy.exceliances.fr/',
-        featured: true,
-    },
-    {
-        title: 'Expert En Conseil',
-        type: 'Website',
-        image: '/project-expertenconseil-v2.png',
-        tech: ['WordPress', 'PHP', 'MySQL'],
-        url: 'https://expertenconseil.com/',
-    },
-    {
-        title: 'Exceliances',
-        type: 'Website',
-        image: '/project-exceliances.png',
-        tech: ['WordPress', 'PHP', 'MySQL'],
-        url: 'http://exceliances.fr/',
-    },
-    {
-        title: 'Ayo Cocktails',
-        type: 'Web App',
-        image: '/project-ayococktails.png',
-        tech: ['Next.js', 'TypeScript', 'Node.js', 'MongoDB'],
-        url: 'https://ayococktails.com/',
-    },
-    {
-        title: 'Beautify Me',
-        type: 'Website',
-        image: '/project-beautifyme.png',
-        tech: ['WordPress', 'PHP', 'MySQL'],
-        url: 'https://beautifyme.ch/',
-    },
-    {
-        title: 'Digcoder',
-        type: 'Website',
-        image: '/project-digcoder-v2.png',
-        tech: ['Nuxt.js', 'JavaScript', 'Bootstrap'],
-        url: 'https://digcoder.com/',
-    },
-]
-
-// Testimonials — real people from the previous portfolio.
-// NOTE: roles are authored (not present in previous data); flagged for validation.
-export const testimonials = [
-    {
-        name: 'Moez Douss',
-        role: 'Collaborator',
-        avatar: '/moez-douss.png',
-        accent: 'exceptional',
-        quote:
-            'Hamza is an exceptional developer, and our collaboration on numerous projects has consistently been successful. His technical skills, professionalism, and communication are top-notch.',
-    },
-    {
-        name: 'Cheima Elhaj',
-        role: 'Project Partner',
-        avatar: '/cheima-elhaj.png',
-        accent: 'exceptional',
-        quote:
-            'Hamza delivered exceptional work, enhancing my projects with his outstanding development skills. His technical expertise, professionalism, and clear communication set him apart.',
-    },
-    {
-        name: 'Lejla Dogu',
-        role: 'Collaborator',
-        avatar: '/lejla-dogu.png',
-        accent: 'remarkable',
-        quote:
-            'Collaborating with Hamza has been truly remarkable and inspiring. His exceptional expertise and seamless communication have consistently ensured our success.',
-    },
-    {
-        name: 'Walid Majdoub',
-        role: 'Project Partner',
-        avatar: '/walid-majdoub.jpg',
-        accent: 'invaluable',
-        quote:
-            'Partnering with Hamza was invaluable — he turned complex requirements into clean, reliable solutions and kept every milestone on track. Sharp, dependable, and a real pleasure to build with.',
-    },
-]
-
-export const contactTopics = ['Full-time role', 'Freelance', 'AI integration', 'Other']
-
-export const navLinks = [
-    {href: '#about', label: 'About'},
-    {href: '#services', label: 'Services'},
-    {href: '#journey', label: 'Journey'},
-    {href: '#stack', label: 'Stack'},
-    {href: '#work', label: 'Work'},
-    {href: '#contact', label: 'Contact'},
-]
-
-// Map — reuse the existing embed (Monastir, Tunisia). No API config changed.
-export const mapEmbedUrl =
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12865.598627820896!2d10.822170000000001!3d35.75657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13002e2e2e2e2e2f%3A0x2e2e2e2e2e2e2e2e!2sMonastir%2C%20Tunisia!5e0!3m2!1sen!2stn!4v1234567890123!5m2!1sen!2stn'
-
-export const suggestedQuestions = [
-    "What are Hamza's technical skills?",
-    "What is Hamza's work experience?",
-    'Does Hamza work with AI?',
-]
 
 export const countryFlags: Record<CountryCode, string> = {
     TN: '🇹🇳',
@@ -366,3 +10,312 @@ export const countryFlags: Record<CountryCode, string> = {
     LU: '🇱🇺',
     CH: '🇨🇭',
 }
+
+export const profile = {
+    name: 'Hamza Beizig',
+    role: 'Full Stack Java / Angular Engineer',
+    location: 'Monastir, Tunisia',
+    email: 'beizig.hamza@gmail.com',
+    phone: '+216 54 023 799',
+    linkedin: 'https://www.linkedin.com/in/hamza-beizig-software-engineer/',
+    avatar: '/hamza-cv.jpg',
+    available: true,
+    // Path of the downloadable CV in /public. Leave empty to hide the "Download CV" buttons.
+    cvUrl: '',
+} as const
+
+export const navLinks = [
+    {href: '#expertise', label: 'Expertise'},
+    {href: '#experience', label: 'Experience'},
+    {href: '#work', label: 'Projects'},
+    {href: '#education', label: 'Education'},
+    {href: '#contact', label: 'Contact'},
+]
+
+export const heroStack = ['Java 17/21', 'Spring Boot 3/4', 'Angular 14 → 21', 'MySQL', 'GitLab CI/CD']
+
+export const stats = [
+    {value: '4 yrs', label: 'Professional experience'},
+    {value: '4', label: 'Countries', countries: ['TN', 'FR', 'LU', 'CH'] as CountryCode[]},
+    {value: 'Java 21', label: 'Spring Boot 4 · Angular 21 in production'},
+    {value: 'Eng.', label: 'Software engineering degree — ESPRIT'},
+]
+
+// Core expertise — straight from the CV
+export const expertise = [
+    {
+        title: 'Back-end',
+        items: ['Java 17/21', 'Spring Boot 3/4', 'REST', 'Spring Security / JWT', 'JPA / Hibernate', 'Swagger / OpenAPI', 'Apache POI'],
+    },
+    {
+        title: 'Front-end',
+        items: ['Angular 14 → 21', 'TypeScript', 'RxJS', 'Reactive & Template-driven Forms', 'Angular Material', 'Interceptors / Guards'],
+    },
+    {
+        title: 'Quality & delivery',
+        items: ['MySQL', 'Liquibase', 'JUnit 5', 'Mockito', 'SonarQube', 'GitLab CI/CD', 'Docker', 'Maven'],
+    },
+    {
+        title: 'AI & productivity',
+        items: ['Claude Code', 'Prompt engineering', 'AI-assisted tests', 'AI-assisted documentation'],
+        note: 'Always with systematic review — no client data shared.',
+        dark: true,
+    },
+]
+
+export const additionalSkills = [
+    {label: 'Languages', items: ['SQL', 'JavaScript', 'PHP', 'Solidity']},
+    {label: 'Testing & quality', items: ['Postman', 'Code reviews', 'Refactoring']},
+    {label: 'Tools & methods', items: ['Git', 'Jira', 'Confluence', 'Scrum', 'Kanban', 'UML']},
+    {label: 'Data', items: ['Neo4j', 'MongoDB']},
+    {label: 'AI', items: ['OpenAI API', 'Claude API']},
+]
+
+export type Experience = {
+    id: string
+    current?: boolean
+    company: string
+    title: string
+    kind?: 'Internship' | 'Part-time'
+    location: string
+    country: CountryCode
+    start: string // YYYY-MM
+    end: string | null
+    period: string
+    client: string
+    clientCountries: CountryCode[]
+    bullets: string[]
+    env: string[]
+}
+
+export const experience: Experience[] = [
+    {
+        id: 'digcoder',
+        current: true,
+        company: 'DIGCODER',
+        title: 'Full Stack Java / Angular Engineer',
+        location: 'Monastir, Tunisia',
+        country: 'TN',
+        start: '2024-01',
+        end: null,
+        period: 'Jan 2024 — Present',
+        client: 'Easy by Exceliances (France) — Wealth and financial planning SaaS',
+        clientCountries: ['FR'],
+        bullets: [
+            'Designed financial, tax and wealth simulation engines: complex calculation rules, configurable rate tables and BigDecimal precision.',
+            'Business requirements analysis with the client and end-to-end feature development, from the Spring Boot API to the Angular interface.',
+            'Secure REST APIs with JWT, documented with Swagger; JPA/Hibernate persistence and Liquibase migrations.',
+            'Reusable Angular components and forms with validation, and asynchronous flows with RxJS.',
+            'Automated the Word and PowerPoint audit deliverables with Apache POI.',
+            'Technical migrations, refactoring and maintenance (Java 21, Spring Boot 4.1.2, Angular 21).',
+            'JUnit 5 / Mockito tests, code reviews and SonarQube monitoring; CI/CD with GitLab in Scrum.',
+            'Refinement workshops with the PO and the designer, and task estimation in Sprint Planning.',
+            'Daily use of Claude Code for code analysis, unit tests, refactoring and documentation — with systematic review and no client data shared.',
+        ],
+        env: ['Java 17/21', 'Spring Boot 3.x/4.1', 'Angular 14 → 21', 'TypeScript', 'RxJS', 'MySQL', 'Liquibase', 'Apache POI', 'Docker', 'GitLab CI/CD', 'Claude Code'],
+    },
+    {
+        id: 'alliance-fs',
+        company: 'ALLIANCE',
+        title: 'Full Stack Java / Angular Developer',
+        location: 'Sousse, Tunisia',
+        country: 'TN',
+        start: '2023-05',
+        end: '2023-12',
+        period: 'May 2023 — Dec 2023',
+        client: 'EasyScope (Tunisia) — Retail management ERP for a fashion brand',
+        clientCountries: ['TN'],
+        bullets: [
+            'Built the catalogue, stock, orders and invoicing modules with Spring Boot and Angular.',
+            'Reliable stock: availability check on validation and restocking on cancellation, within a transaction.',
+            'Product variants (sizes, colours) and Angular interfaces with Reactive Forms.',
+            'Liquibase changeSets (tables, columns, constraints) for the products, stock and orders modules.',
+            'Angular management screens from Figma mock-ups: lists with search and pagination, forms and detail pages.',
+            'JUnit 5 / Mockito tests of the stock rules, and technical guides to ease developer onboarding.',
+        ],
+        env: ['Java 17', 'Spring Boot 3.0', 'Spring Data JPA', 'Angular 14', 'MySQL', 'Liquibase', 'JUnit 5', 'Mockito', 'Figma'],
+    },
+    {
+        id: 'neofacto',
+        company: 'NEOFACTO',
+        title: 'Full Stack Developer',
+        kind: 'Internship',
+        location: 'Esch-sur-Alzette, Luxembourg',
+        country: 'LU',
+        start: '2022-10',
+        end: '2023-04',
+        period: 'Oct 2022 — Apr 2023',
+        client: 'Perikles (Luxembourg) — NFT marketplace platform',
+        clientCountries: ['LU'],
+        bullets: [
+            'Spring Boot REST APIs to manage and trade digital assets.',
+            'Modelled NFT ownership and transfers with Neo4j; interaction with Ethereum smart contracts through Web3j.',
+            'Feature delivery in an international Scrum team, on site in Luxembourg.',
+        ],
+        env: ['Java 17', 'Spring Boot 2.7', 'Angular 14', 'TypeScript', 'Neo4j', 'Web3j', 'Solidity'],
+    },
+    {
+        id: 'alliance-web',
+        company: 'ALLIANCE',
+        title: 'Web Developer',
+        kind: 'Part-time',
+        location: 'Sousse, Tunisia',
+        country: 'TN',
+        start: '2021-08',
+        end: '2022-09',
+        period: 'Aug 2021 — Sep 2022',
+        client: 'Carhabtek, Ayo Prestige Tour, BeautifyMe, Immo360 — Tunisia and Switzerland',
+        clientCountries: ['TN', 'CH'],
+        bullets: [
+            'Built custom websites for four clients from Figma mock-ups.',
+            'SEO, performance and user-experience optimisation; technical audits, deployment and hosting on OVHcloud.',
+        ],
+        env: ['PHP', 'WordPress', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Figma', 'OVHcloud'],
+    },
+    {
+        id: 'cosoft',
+        company: 'COSOFT-IT',
+        title: 'Web & Mobile Developer',
+        kind: 'Internship',
+        location: 'Monastir, Tunisia',
+        country: 'TN',
+        start: '2020-03',
+        end: '2020-06',
+        period: 'Mar 2020 — Jun 2020',
+        client: 'AlloDoctor (Tunisia) — Medical appointment platform',
+        clientCountries: ['TN'],
+        bullets: [
+            'Designed a web and mobile application with React and React Native.',
+            'Built the scheduling, profiles and notifications modules and the Node.js / Express APIs.',
+        ],
+        env: ['JavaScript', 'Node.js', 'Express', 'React', 'React Native', 'MongoDB', 'Adobe XD'],
+    },
+]
+
+export const education = [
+    {
+        id: 'esprit',
+        degree: 'National Engineering Degree in Software Development',
+        level: 'Engineering degree · Bac+5',
+        school: 'ESPRIT',
+        schoolFull: 'Private Higher School of Engineering and Technology',
+        location: 'Ariana, Tunisia',
+        start: '2020',
+        end: '2023',
+        topics: ['Full-stack development', 'Software architecture', 'Modern development practices'],
+    },
+    {
+        id: 'isimm',
+        degree: "Bachelor's Degree in Computer Science",
+        level: 'Bachelor · Bac+3',
+        school: 'ISIMM',
+        schoolFull: 'Higher Institute of Computer Science and Mathematics of Monastir',
+        location: 'Monastir, Tunisia',
+        start: '2017',
+        end: '2020',
+        topics: ['Computer science principles', 'Programming fundamentals'],
+    },
+]
+
+export const languages = [
+    {name: 'Arabic', level: 'Native', score: 5},
+    {name: 'French', level: 'Fluent', score: 4},
+    {name: 'English', level: 'Fluent', score: 4},
+]
+
+// Case studies (featured) and client websites — mockups in /public/projects
+export const caseStudy = {
+    title: 'Easy by Exceliances',
+    image: '/projects/easy.webp',
+    url: 'https://easy.exceliances.fr/',
+    tags: ['SaaS', 'France', '2024 — now'],
+    challenge:
+        'Wealth advisors need exact financial, tax and estate simulations — and client-ready audit reports.',
+    built:
+        'Simulation engines with configurable rate tables, secured Spring Boot APIs, Angular forms, and Word / PowerPoint generation with Apache POI.',
+    tech: ['Spring Boot', 'Angular', 'MySQL', 'Liquibase', 'Apache POI'],
+}
+
+export const sideCases = [
+    {
+        meta: 'ERP · Tunisia · 2023',
+        title: 'EasyScope',
+        text: 'Retail ERP for a fashion brand — catalogue, orders, invoicing, and reliable stock with transactional checks.',
+        tech: ['Spring Boot 3', 'Angular 14', 'Liquibase'],
+    },
+    {
+        meta: 'Web3 · Luxembourg · 2022',
+        title: 'Perikles',
+        text: 'NFT marketplace — asset trading APIs, ownership graph in Neo4j, Ethereum smart contracts via Web3j.',
+        tech: ['Spring Boot', 'Neo4j', 'Web3j'],
+    },
+]
+
+export const websites = [
+    {title: 'Carhabtek', type: 'E-commerce', country: 'TN' as CountryCode, image: '/projects/carhabtek.webp', url: 'https://carhabtek.tn/'},
+    {title: 'Exceliances', type: 'Corporate website', country: 'FR' as CountryCode, image: '/projects/exceliances.webp', url: 'https://exceliances.fr/'},
+    {title: 'Expert En Conseil', type: 'Corporate website', country: 'FR' as CountryCode, image: '/projects/expertenconseil.webp', url: 'https://expertenconseil.fr/'},
+    {title: 'Immo360', type: 'Corporate website', country: 'CH' as CountryCode, image: '/projects/immo360.webp', url: 'https://immo360grad.ch/'},
+    {title: 'BeautifyMe', type: 'Beauty salon website', country: 'CH' as CountryCode, image: '/projects/beautifyme.webp', url: 'https://beautifyme.ch/'},
+    {title: 'Ayo Cocktails', type: 'Brand website', country: 'TN' as CountryCode, image: '/projects/ayococktails.webp', url: 'https://ayococktails.com/'},
+    {title: 'Digcoder', type: 'Agency website', country: 'TN' as CountryCode, image: '/projects/digcoder.webp', url: 'https://digcoder.com/'},
+]
+
+export const process = [
+    {title: 'Understand', text: 'Refinement workshops with the PO, designer and client; estimation in Sprint Planning.'},
+    {title: 'Build end-to-end', text: 'Spring Boot API, database migration and Angular interface — shipped as one feature.'},
+    {title: 'Prove quality', text: 'JUnit 5 / Mockito tests, code reviews, SonarQube gates and GitLab CI/CD.'},
+    {title: 'Accelerate with AI', text: 'Claude Code for analysis, tests, refactoring and docs — always reviewed.', accent: true},
+]
+
+// Testimonials — real people from the previous portfolio.
+export const testimonials = [
+    {
+        name: 'Moez Douss',
+        role: 'Collaborator',
+        avatar: '/moez-douss.png',
+        quote:
+            'Hamza is an exceptional developer, and our collaboration on numerous projects has consistently been successful. His technical skills, professionalism, and communication are top-notch.',
+    },
+    {
+        name: 'Walid Majdoub',
+        role: 'Project Partner',
+        avatar: '/walid-majdoub.jpg',
+        quote:
+            'Partnering with Hamza was invaluable — he turned complex requirements into clean, reliable solutions and kept every milestone on track. Sharp, dependable, and a real pleasure to build with.',
+    },
+    {
+        name: 'Cheima Elhaj',
+        role: 'Project Partner',
+        avatar: '/cheima-elhaj.png',
+        quote:
+            'Hamza delivered exceptional work, enhancing my projects with his outstanding development skills. His technical expertise, professionalism, and clear communication set him apart.',
+    },
+    {
+        name: 'Lejla Dogu',
+        role: 'Collaborator',
+        avatar: '/lejla-dogu.png',
+        quote:
+            'Collaborating with Hamza has been truly remarkable and inspiring. His exceptional expertise and seamless communication have consistently ensured our success.',
+    },
+]
+
+export const companies = [
+    'DIGCODER',
+    'EXCELIANCES',
+    'ALLIANCE',
+    'NEOFACTO',
+    'COSOFT-IT',
+    'CARHABTEK',
+    'IMMO360',
+    'BEAUTIFYME',
+    'AYO PRESTIGE TOUR',
+] as const
+
+export const contactTopics = ['Full-time role', 'Freelance mission', 'Other']
+
+export const suggestedQuestions = [
+    "What are Hamza's technical skills?",
+    "What is Hamza's work experience?",
+    'What did Hamza build for Easy by Exceliances?',
+]

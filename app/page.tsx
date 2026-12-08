@@ -1,10 +1,11 @@
 import Nav from '@/components/sections/Nav'
 import Hero from '@/components/sections/Hero'
 import Stats from '@/components/sections/Stats'
-import Services from '@/components/sections/Services'
-import Journey from '@/components/sections/Journey'
-import Stack from '@/components/sections/Stack'
+import Expertise from '@/components/sections/Expertise'
+import Experience from '@/components/sections/Experience'
 import Work from '@/components/sections/Work'
+import Process from '@/components/sections/Process'
+import Education from '@/components/sections/Education'
 import Testimonials from '@/components/sections/Testimonials'
 import Contact from '@/components/sections/Contact'
 
@@ -15,10 +16,11 @@ export default function Home() {
       <Nav />
       <Hero />
       <Stats />
-      <Services />
-      <Journey />
-      <Stack />
+      <Expertise />
+      <Experience />
       <Work />
+      <Process />
+      <Education />
       <Testimonials />
       <Contact />
     </main>

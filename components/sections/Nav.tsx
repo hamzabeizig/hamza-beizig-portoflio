@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Menu, X, ArrowUpRight } from 'lucide-react'
+import { Menu, X, ArrowUpRight, Download } from 'lucide-react'
 import { navLinks, profile } from '@/data/profile'
 import { cn } from '@/lib/utils'
 
@@ -9,8 +9,7 @@ function Logo() {
   return (
     <span className="inline-flex items-center gap-2.5">
       <span
-        className="grid h-8 w-8 place-items-center rounded-full text-[13px] font-semibold text-white"
-        style={{ background: 'var(--grad)' }}
+        className="grid h-8 w-8 place-items-center rounded-[10px] bg-[var(--blue)] text-[13px] font-semibold text-white"
       >
         HB
       </span>
@@ -97,12 +96,22 @@ export default function Nav() {
             ))}
           </div>
 
-          <a
-            href="#contact"
-            className="hidden items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[14px] font-medium text-[var(--ink)] min-[961px]:inline-flex"
-          >
-            Let&apos;s talk <ArrowUpRight size={15} strokeWidth={2.25} />
-          </a>
+          {profile.cvUrl ? (
+            <a
+              href={profile.cvUrl}
+              download
+              className="hidden items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[14px] font-medium text-[var(--ink)] min-[961px]:inline-flex"
+            >
+              <Download size={15} strokeWidth={2.25} /> Download CV
+            </a>
+          ) : (
+            <a
+              href="#contact"
+              className="hidden items-center gap-1.5 rounded-full bg-white px-4 py-2 text-[14px] font-medium text-[var(--ink)] min-[961px]:inline-flex"
+            >
+              Let&apos;s talk <ArrowUpRight size={15} strokeWidth={2.25} />
+            </a>
+          )}
 
           <button
             aria-label="Open menu"
